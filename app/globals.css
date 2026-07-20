@@ -1,0 +1,29 @@
+/*
+============================================================
+ app/globals.css — Global Styles & Tailwind Directives
+============================================================
+
+ TODO: Set up Tailwind directives and custom component styles.
+
+ This file is loaded by layout.jsx. Add:
+ 1. @tailwind directives (base, components, utilities)
+ 2. Custom base layer styles (body defaults, selection color)
+ 3. Component classes (card, sidebar-link, etc.)
+ 4. Utility classes (scrollbar styling, etc.)
+
+ 💡 REFERENCE: Look at the reference solution for a complete globals.css
+============================================================
+*/
+
+/* TODO: Add @tailwind directives below */
+/*
+  @tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+*/
+
+/* TODO: Add @layer base styles for html, body, ::selection */
+
+/* TODO: Add @layer components for card, sidebar-link, sidebar-link-active */
+
+/* TODO: Add @layer utilities for scrollbar-thin */

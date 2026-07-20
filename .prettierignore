@@ -1,0 +1,4 @@
+# prettier ignore
+.next
+node_modules
+dist
